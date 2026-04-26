@@ -69,7 +69,7 @@ mvn -version
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/HardwarePerformanceEvaluator.git
+git clone https://github.com/BennyBoo30/HardwarePerformanceEvaluator.git
 cd HardwarePerformanceEvaluator
 ```
 
